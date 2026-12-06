@@ -46,7 +46,7 @@ This approach provides personalized recommendations without requiring a separate
 
 1. Clone or download this repository.
 2. Open the project folder.
-3. Open `index.html` in your browser.
+3. Open `down.html` in your browser.
 4. Select your preferences and explore personalized activity recommendations.
 
 An internet connection is required to retrieve real-time weather information.
